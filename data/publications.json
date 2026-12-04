@@ -1,0 +1,60 @@
+[
+  {
+    "year": 2026,
+    "status": "review",
+    "venue": "Under review",
+    "note": "posted Dec 3, 2026",
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "authors": [
+      [
+        "Mian-Heng Shan",
+        "https://samynhn.github.io/",
+        0,
+        0
+      ],
+      [
+        "Cheng-De Fan",
+        "https://cdfan0627.github.io/",
+        1,
+        0
+      ],
+      [
+        "Cheng-Yu Yang",
+        null,
+        1,
+        0
+      ],
+      [
+        "Cheng-Kuan Lin",
+        "https://scholar.google.com/citations?user=hDmmBGwAAAAJ",
+        0,
+        0
+      ],
+      [
+        "Yu-Chee Tseng",
+        "https://scholar.google.com/citations?user=BvZeOPIAAAAJ",
+        0,
+        0
+      ],
+      [
+        "Yu-Lun Liu",
+        "https://yulunalexliu.github.io/",
+        0,
+        0
+      ]
+    ],
+    "tldr": "LiteCa is a training-free, plug-and-play framework that exploits the low-rank structure of AdaLN modulation to build compact feature caches for Diffusion Transformers, reducing cache memory by 90–99% while improving inference speed and generation quality.",
+    "links": {
+      "arxiv": "2612.06318",
+      "pdf": "https://arxiv.org/pdf/2612.06318",
+      "hf": "https://huggingface.co/papers/2612.06318",
+      "code": "https://github.com/samynhn/LiteCa",
+      "project": "https://samynhn.github.io/LiteCa/"
+    },
+    "teaser": {
+      "video": "assets/liteca-teaser.mp4",
+      "poster": "assets/liteca-teaser.jpg"
+    },
+    "bibtex": "@misc{shan2026liteca,\n  title         = {LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration},\n  author        = {Mian-Heng Shan and Cheng-De Fan and Cheng-Yu Yang and Cheng-Kuan Lin and Yu-Chee Tseng and Yu-Lun Liu},\n  year          = {2026},\n  eprint        = {2612.06318},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CV},\n  url           = {https://arxiv.org/abs/2612.06318}\n}"
+  }
+]
